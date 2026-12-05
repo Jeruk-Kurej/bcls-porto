@@ -281,6 +281,7 @@ export const projectsData: Project[] = [
     ],
     techStack: ["Python", "OSMnx", "NetworkX", "GeoPandas", "Shapely", "pygame-ce"],
     repos: [{ label: "Source code", href: "https://github.com/Jeruk-Kurej/Rute-Lari-Anti-Haus" }],
+    images: ["/images/rute-lari/rute-lari-1.png"]
   },
   {
     id: "cyber-block",
@@ -302,6 +303,7 @@ export const projectsData: Project[] = [
     ],
     techStack: ["Python", "pygame-ce", "uv", "unittest"],
     repos: [{ label: "Source code", href: "https://github.com/Jeruk-Kurej/Cyber-Block" }],
+    images: ["/images/cyber-block/cyber-block-1.png", "/images/cyber-block/cyber-block-2.png"]
   },
   {
     id: "the-sloping-vale",
@@ -324,6 +326,7 @@ export const projectsData: Project[] = [
     ],
     techStack: ["Unity 6 (URP)", "C#", "Blender", "HLSL"],
     repos: [],
+    images: ["/images/sloping-vale/sloping-vale-1.jpg", "/images/sloping-vale/sloping-vale-2.jpg", "/images/sloping-vale/sloping-vale-3.jpg"]
   },
   {
     id: "dem-sift",

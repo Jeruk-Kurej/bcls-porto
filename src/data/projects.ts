@@ -164,6 +164,7 @@ export const projectsData: Project[] = [
     ],
     techStack: ["Flutter", "Dart", "Supabase", "Google Sign-In", "Google Gemini API", "Midtrans"],
     repos: [{ label: "Source code", href: "https://github.com/Jeruk-Kurej/YukBadmin" }],
+    images: ["/images/yukbadmin/yukbadmin-1.png"]
   },
   {
     id: "gki-darmo-permai",
@@ -348,6 +349,7 @@ export const projectsData: Project[] = [
     ],
     techStack: ["Unity 6", "C#"],
     repos: [{ label: "Source code", href: "https://github.com/Jeruk-Kurej/dem-sift" }],
+    images: ["/images/dem-sift/dem-sift-1.jpg", "/images/dem-sift/dem-sift-2.jpg", "/images/dem-sift/dem-sift-3.jpg"]
   }
 ];
 

@@ -84,7 +84,7 @@ export const projectsData: Project[] = [
       { title: "Colour check for PDFs", description: "Reads the file in the browser and suggests which pages can be printed in black and white to save money.", icon: "FileText" },
       { title: "Suggestions and reports", description: "Signed-in users suggest new shops or report wrong data, and admins review them in a Filament panel.", icon: "ShieldCheck" },
     ],
-    techStack: ["Laravel (PHP)", "Inertia.js", "React", "TypeScript", "Tailwind CSS", "Filament", "Supabase", "Google Gemini API", "Leaflet"],
+    techStack: ["Laravel 13 (PHP)", "Inertia.js", "React", "TypeScript", "Tailwind CSS", "Filament", "Supabase", "Google Gemini API", "Leaflet"],
     repos: [{ label: "Source code", href: "https://github.com/Jeruk-Kurej/CariPrint" }],
     liveUrl: "https://cariprint.lius.my.id",
     images: ["/images/cariprint/cariprint-1.png", "/images/cariprint/cariprint-2.png", "/images/cariprint/cariprint-3.png"]
@@ -257,7 +257,7 @@ export const projectsData: Project[] = [
       { title: "Payment verification", description: "Down payments and final payments are checked and approved by an admin.", icon: "ShieldCheck" },
       { title: "Role-based dashboards", description: "Separate views for admins, customers, and technicians.", icon: "LayoutDashboard" },
     ],
-    techStack: ["Next.js (App Router)", "React", "TypeScript", "Prisma ORM", "MySQL", "NextAuth.js", "Tailwind CSS"],
+    techStack: ["Next.js (App Router)", "React", "TypeScript", "Prisma ORM", "TiDB (MySQL)", "NextAuth.js", "Cloudinary", "Tailwind CSS"],
     repos: [{ label: "Source code", href: "https://github.com/Jeruk-Kurej/FixIt" }],
     liveUrl: "https://fix-it-project.vercel.app",
     images: ["/images/fixit/fixit-1.png", "/images/fixit/fixit-2.png", "/images/fixit/fixit-3.png"]

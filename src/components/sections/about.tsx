@@ -1,9 +1,10 @@
 import { Section } from "@/components/ui/section";
 
 const toolkit = [
-  { area: "Mobile", tools: ["Swift", "SwiftUI", "Kotlin", "Jetpack Compose"] },
-  { area: "Web", tools: ["Next.js", "React", "Laravel"] },
-  { area: "Data and services", tools: ["MySQL", "PostgreSQL", "Firebase", "Prisma", "Cloudinary"] },
+  { area: "Mobile", tools: ["Swift", "SwiftUI", "Kotlin", "Jetpack Compose", "Flutter"] },
+  { area: "Web", tools: ["Next.js", "React", "TypeScript", "Laravel", "Tailwind CSS"] },
+  { area: "Data and services", tools: ["MySQL", "PostgreSQL", "Firebase", "Supabase", "Prisma", "Cloudinary"] },
+  { area: "Games and graphics", tools: ["Unity", "C#", "Blender", "Three.js", "Python"] },
 ];
 
 export const AboutSection = () => {
@@ -23,7 +24,7 @@ export const AboutSection = () => {
         </p>
       </div>
 
-      <dl className="mt-12 grid gap-x-10 gap-y-8 sm:grid-cols-3">
+      <dl className="mt-12 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
         {toolkit.map((group) => (
           <div key={group.area}>
             <dt className="font-medium text-depth">{group.area}</dt>

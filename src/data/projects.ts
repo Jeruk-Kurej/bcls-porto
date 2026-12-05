@@ -330,8 +330,8 @@ export const projectsData: Project[] = [
     images: ["/images/sloping-vale/sloping-vale-1.jpg", "/images/sloping-vale/sloping-vale-2.jpg", "/images/sloping-vale/sloping-vale-3.jpg"]
   },
   {
-    id: "dem-sift",
-    title: "DEM-SIFT",
+    id: "dental-dash",
+    title: "Dental Dash",
     subtitle: "Dental Health Learning Game for Children",
     platform: "Game",
     period: "Sep 2026 – Dec 2026",

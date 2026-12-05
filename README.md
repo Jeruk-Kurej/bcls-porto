@@ -2,7 +2,7 @@
 
 Source for my portfolio website: [bryancarlie.vercel.app](https://bryancarlie.vercel.app).
 
-It shows who I am, six projects with their case studies, my experience, and a downloadable CV.
+It shows who I am, thirteen projects (web, mobile, games, and desktop) with their case studies, my experience, and a downloadable CV.
 
 ## Stack
 

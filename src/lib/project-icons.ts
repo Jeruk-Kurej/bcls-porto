@@ -24,6 +24,20 @@ import {
   Store,
   Video,
   Sparkles,
+  Printer,
+  MapPin,
+  Undo2,
+  Zap,
+  Code,
+  Terminal,
+  Camera,
+  Droplets,
+  Route,
+  Footprints,
+  Gamepad2,
+  Cpu,
+  Mountain,
+  Box,
   type LucideIcon
 } from "lucide-react";
 
@@ -53,6 +67,20 @@ export const featureIconMap: Record<string, LucideIcon> = {
   LayoutDashboard,
   Store,
   Video,
+  Printer,
+  MapPin,
+  Undo2,
+  Zap,
+  Code,
+  Terminal,
+  Camera,
+  Droplets,
+  Route,
+  Footprints,
+  Gamepad2,
+  Cpu,
+  Mountain,
+  Box,
 };
 
 export const getFeatureIcon = (name?: string): LucideIcon => {

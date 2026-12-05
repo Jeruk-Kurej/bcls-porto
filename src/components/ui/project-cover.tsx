@@ -31,7 +31,7 @@ export const ProjectCover = ({ project, sizes, className }: ProjectCoverProps) =
   // No screenshots yet: show what the app does instead of an empty placeholder
   return (
     <div className={cn("@container flex flex-col justify-between gap-6 rounded-[0.875rem] bg-foam p-6 sm:aspect-[16/10]", className)}>
-      <p className="text-sm font-medium text-tide-deep">{project.platform} app</p>
+      <p className="text-sm font-medium text-tide-deep">{project.platform === "Game" ? "Game" : `${project.platform} app`}</p>
       {/* Type scales with the cover's own width, so the list fills small and large cards alike */}
       <ul className="space-y-[0.4em] font-display font-medium leading-tight text-depth [font-size:clamp(1.0625rem,4.6cqw,1.5rem)]">
         {project.features.slice(0, MAX_FEATURES).map((feature) => {

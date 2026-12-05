@@ -96,14 +96,18 @@ export default async function ProjectDetailPage({ params }: PageProps) {
             </div>
             <div>
               <dt className="text-muted">Links</dt>
-              <dd className="mt-1 flex flex-col items-start gap-1.5">
-                {project.liveUrl && <ExternalLink href={project.liveUrl}>Live site</ExternalLink>}
-                {project.repos.map((repo) => (
-                  <ExternalLink key={repo.href} href={repo.href}>
-                    {repo.label}
-                  </ExternalLink>
-                ))}
-              </dd>
+              {project.liveUrl || project.repos.length > 0 ? (
+                <dd className="mt-1 flex flex-col items-start gap-1.5">
+                  {project.liveUrl && <ExternalLink href={project.liveUrl}>Live site</ExternalLink>}
+                  {project.repos.map((repo) => (
+                    <ExternalLink key={repo.href} href={repo.href}>
+                      {repo.label}
+                    </ExternalLink>
+                  ))}
+                </dd>
+              ) : (
+                <dd className="mt-1 text-depth">Private course repository</dd>
+              )}
             </div>
           </dl>
         </div>

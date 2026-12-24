@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Fraunces, Instrument_Sans } from "next/font/google";
 import { SiteHeader } from "@/components/ui/site-header";
 import { FooterSection } from "@/components/sections/footer";
+import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
 const fraunces = Fraunces({
@@ -18,7 +19,7 @@ const instrumentSans = Instrument_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://bryancarlie.vercel.app"),
+  metadataBase: new URL(siteUrl),
   title: "Bryan Carlie Lukito Setiawan | Portfolio",
   description: "Full-Stack Application Developer specializing in iOS, Android, and Web applications. Explore my projects, journey, and technical toolkit.",
   keywords: ["Bryan Carlie", "Portfolio", "Full-Stack Developer", "Software Engineer", "iOS Developer", "Next.js", "React", "SwiftUI"],
@@ -27,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://bryancarlie.vercel.app",
+    url: siteUrl,
     title: "Bryan Carlie Lukito Setiawan | Portfolio",
     description: "Full-Stack Application Developer specializing in iOS, Android, and Web applications. Explore my projects, journey, and technical toolkit.",
     siteName: "Bryan Carlie Portfolio",
